@@ -21,7 +21,7 @@ export class TestEvent extends CustomEvent {
 ## Using auto completion provided by custom subclasses
 
 First, you need to generate proper jsconfig.json files.
-You can do this manually or by using [plugin I wrote].
+You can do this manually or by using [plugin I wrote](https://github.com/Ziemniakoss/lwc-typings-generator).
 
 After you generate (or create) jsonfig.json, in component that handles custom event use:
 
